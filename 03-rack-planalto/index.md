@@ -1,8 +1,5 @@
 ---
-notion_page_id: "327f1bb8-2188-810f-903a-cd9196cd3b9c"
 title: "Definição do Problema — Rack Planalto"
-last_synced: "2026-03-18T17:21:36.100708+00:00"
-notion_url: "https://www.notion.so/Defini-o-do-Problema-Rack-Planalto-327f1bb82188810f903acd9196cd3b9c"
 ---
 
 # Definição do Problema

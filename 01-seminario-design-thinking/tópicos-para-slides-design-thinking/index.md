@@ -1,8 +1,5 @@
 ---
-notion_page_id: "319f1bb8-2188-80e5-be9f-dc7ebcb92ebb"
 title: "Tópicos para Slides — Design Thinking"
-last_synced: "2026-03-16T23:27:37.861813+00:00"
-notion_url: "https://www.notion.so/T-picos-para-Slides-Design-Thinking-319f1bb8218880e5be9fdc7ebcb92ebb"
 ---
 
 # Tópicos para Slides — Design Thinking

@@ -1,8 +1,5 @@
 ---
-notion_page_id: "319f1bb8-2188-80f2-b8c4-f6e733cbc5e6"
 title: "Seminário: Design Thinking"
-last_synced: "2026-03-16T23:27:37.863392+00:00"
-notion_url: "https://www.notion.so/Semin-rio-Design-Thinking-319f1bb8218880f2b8c4f6e733cbc5e6"
 ---
 
 # Seminário: Design Thinking

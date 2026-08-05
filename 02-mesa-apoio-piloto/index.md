@@ -1,8 +1,5 @@
 ---
-notion_page_id: "327f1bb8-2188-81e8-b106-c3dca92b1cea"
 title: "Definição do Problema — Mesa de Apoio Piloto"
-last_synced: "2026-03-18T23:46:39.373929+00:00"
-notion_url: "https://www.notion.so/Defini-o-do-Problema-Mesa-de-Apoio-Piloto-327f1bb8218881e8b106c3dca92b1cea"
 ---
 
 # Definição do Problema

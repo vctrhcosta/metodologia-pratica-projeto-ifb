@@ -1,8 +1,5 @@
 ---
-notion_page_id: "319f1bb8-2188-803c-984f-e678481fc211"
 title: "Controle do Grupo — Seminário: Design Thinking"
-last_synced: "2026-03-16T23:27:31.310042+00:00"
-notion_url: "https://www.notion.so/Controle-do-Grupo-Semin-rio-Design-Thinking-319f1bb82188803c984fe678481fc211"
 ---
 
 # Controle do Grupo — Seminário: Design Thinking
